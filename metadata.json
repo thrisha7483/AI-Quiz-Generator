@@ -1,0 +1,6 @@
+{
+  "name": "QuizGen AI – Smart Quiz Generator",
+  "description": "An intelligent full-stack quiz generation and adaptive learning platform powered by Gemini AI for students, teachers, and educational institutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
